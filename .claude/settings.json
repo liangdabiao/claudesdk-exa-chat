@@ -4,7 +4,7 @@
       "command": "npx",
       "args": ["-y", "exa-mcp-server"],
       "env": {
-        "EXA_API_KEY": "e8682bad-449c-4919-b019-db870e69f6ce"
+        "EXA_API_KEY": "e8682bad-449c-4919-b019-db870e6ce"
       }
     }
   }
