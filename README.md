@@ -165,3 +165,9 @@ exa-chat/
 - **Tailwind CSS 4** — 样式
 - **Vite 6** — 构建工具
 - **TypeScript** — 类型安全
+
+
+## 感谢和参考
+https://linux.do/  感谢佬友，
+
+https://github.com/liangdabiao/claudesdk-skill  AI生成claude-agent-sdk 项目
